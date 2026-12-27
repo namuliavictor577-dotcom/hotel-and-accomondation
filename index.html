@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173e32">
+  <meta name="description" content="Destination Lounge in Embakasi Pipeline, Nairobi: Kenyan food, drinks, a rooftop lounge for events and comfortable accommodation.">
+  <title>Destination Lounge | Stay, Dine & Celebrate in Embakasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Destination Lounge home">
+        <span class="brand-mark" aria-hidden="true">D<span>L</span></span>
+        <span class="brand-name">Destination <b>Lounge</b><small>EMBAKASI · NAIROBI</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span><span></span></button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#about">Our story</a><a href="#rooftop">Rooftop</a><a href="#people">Our team</a><a href="#services">Food & drinks</a><a class="js-reveal-rooms" href="#rooms">Rooms</a><a href="#contact">Contact</a>
+        <a class="nav-cta js-whatsapp" data-kind="general" href="#contact">Talk to us <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="images/homepage.jpg" alt="Destination Lounge" fetchpriority="high" onerror="this.onerror=null;this.src='images/homepage.jpg'">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow eyebrow-light"><span></span> YOUR NEIGHBOURHOOD RETREAT IN EMBAKASI</p>
+        <h1 id="hero-title">Stay a little.<br><em>Feel at home.</em></h1>
+        <p class="hero-copy">Good food, a welcoming lounge, rooftop celebrations and a comfortable place to rest — all in Embakasi Pipeline, Nairobi.</p>
+        <div class="hero-actions"><a class="button button-gold js-reveal-rooms" href="#rooms">Explore our rooms <span aria-hidden="true">→</span></a><a class="button button-outline" href="#services">See the menu</a></div>
+        <p class="hero-caption">Destination Lounge — where Nairobi welcomes you.</p>
+      </div>
+      <div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span><span>Here for you since <b>2015</b></span></div>
+    </section>
+
+    <section class="intro-strip" aria-label="Our highlights"><div class="container intro-grid"><p><span>01</span> Warm hospitality</p><p><span>02</span> Kenyan favourites</p><p><span>03</span> Rooftop events</p><p><span>04</span> Embakasi Pipeline</p></div></section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-photo-wrap"><img class="about-photo" src="images/about.jpg" alt="Destination Lounge bar area" loading="lazy" onerror="this.onerror=null;this.src='images/about.jpg'"><span class="photo-stamp"><b>Since</b><strong>2015</strong><small>NAIROBI, KENYA</small></span></div>
+        <div class="about-copy"><p class="eyebrow"><span></span> A PLACE TO FEEL WELCOME</p><h2>More than a stop.<br><em>A place to settle in.</em></h2><p>Since opening our doors in 2015, Destination Lounge has been welcoming guests in Embakasi Pipeline with a simple promise: a relaxed place to enjoy a meal, catch up over a drink or get a good night’s rest.</p><p>Whether you’re visiting the neighbourhood, planning a rooftop gathering or making a short stay, our team is here to make you feel at ease — with familiar Kenyan flavours and comfortable rooms close at hand.</p><a class="text-link" href="#contact">Come say hello <span aria-hidden="true">→</span></a><div class="about-location"><span class="location-pin" aria-hidden="true">⌖</span><span><b>Find us in Embakasi Pipeline</b><small>Nairobi, Kenya</small></span></div></div>
+      </div>
+    <section class="section rooftop-section" id="rooftop">
+  <div class="container rooftop-grid">
+    <div class="rooftop-photo-wrap">
+      <img class="rooftop-photo" src="images/rooftop.jpg" alt="Destination Lounge rooftop event space" loading="lazy" onerror="this.onerror=null;this.src='images/rooftop.jpg'">
+      <span class="rooftop-photo-label">GATHER ABOVE THE CITY</span>
+    </div>
+
+    <div class="rooftop-copy">
+      <p class="eyebrow"><span></span> MAKE ROOM FOR A GREAT DAY</p>
+      <h2>Meet, celebrate<br><em>and make it yours.</em></h2>
+      <p>Our rooftop lounge is available for conferences, parties and special celebrations. Bring your guests together in a welcoming open-air setting in Embakasi.</p>
+
+      <div class="event-rate">
+        <span>ROOFTOP EVENT HIRE</span>
+        <strong>KSh 30,000 <small>/ day</small></strong>
+        <small class="event-rate-note">Please contact us to confirm availability and event details.</small>
+      </div>
+
+      <a class="button button-dark js-whatsapp" data-kind="event" href="#contact">Enquire about your event <span aria-hidden="true">↗</span></a>
+
+      <!-- NEW: Button to open event gallery -->
+      <button
+        class="button button-gold"
+        type="button"
+        id="rooftop-gallery-toggle"
+        aria-expanded="false"
+        aria-controls="rooftop-gallery"
+      >
+        See the rooftop vibes <span aria-hidden="true">→</span>
+      </button>
+    </div>
+
+    <!-- NEW: Gallery containers (hidden by default) -->
+    <div id="rooftop-gallery" hidden>
+      <div class="rooftop-gallery-grid">
+        <article class="rooftop-gallery-card">
+          <img
+            src="images/floor.jpg"
+            alt="The full lounge floor layout"
+            loading="lazy"
+            onerror="this.onerror=null;this.src='images/floor.jpeg'"
+          >
+          <h3>All space, all set</h3>
+          <p>Walk in to a lounge floor designed for smooth gatherings, easy flow, and great views.</p>
+        </article>
+
+        <article class="rooftop-gallery-card">
+          <img
+            src="images/birthday.jpg"
+            alt="Birthday celebration on the rooftop"
+            loading="lazy"
+            onerror="this.onerror=null;this.src='images/birthday.jpeg'"
+          >
+          <h3>Birthday energy</h3>
+          <p>From cake moments to cheers—make your birthday a rooftop headline.</p>
+        </article>
+
+        <article class="rooftop-gallery-card">
+          <img
+            src="images/clubbing.jpg"
+            alt="People clubbing and celebrating"
+            loading="lazy"
+            onerror="this.onerror=null;this.src='images/clubbing.jpeg'"
+          >
+          <h3>Clubbing & vibes</h3>
+          <p>Lights up, music on—dance the night away with your crew above the city.</p>
+        </article>
+
+        <article class="rooftop-gallery-card">
+          <img
+            src="images/graduation.jpg"
+            alt="Graduation celebration"
+            loading="lazy"
+            onerror="this.onerror=null;this.src='images/graduation.jpeg'"
+          >
+          <h3>Graduation cheers</h3>
+          <p>Celebrate the big win—toast to hard work, fresh starts, and proud moments.</p>
+        </article>
+
+        <article class="rooftop-gallery-card">
+          <img
+            src="images/meeting.jpg"
+            alt="Meeting and gathering on the rooftop lounge"
+            loading="lazy"
+            onerror="this.onerror=null;this.src='images/meeting.jpeg'"
+          >
+          <h3>Meet, plan, connect</h3>
+          <p>Clear conversations in a relaxed atmosphere—perfect for teams and important discussions.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEW: small inline script to open/close the containers -->
+<script>
+  (function () {
+    const toggle = document.getElementById('rooftop-gallery-toggle');
+    const panel = document.getElementById('rooftop-gallery');
+    if (!toggle || !panel) return;
+
+    toggle.addEventListener('click', () => {
+      const isHidden = panel.hasAttribute('hidden');
+      if (isHidden) {
+        panel.removeAttribute('hidden');
+        toggle.setAttribute('aria-expanded', 'true');
+      } else {
+        panel.setAttribute('hidden', '');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  })();
+</script>
+
+    </section>
+
+    <section class="section people-section" id="people">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow"><span></span> THE PEOPLE BEHIND THE WELCOME</p><h2>Hospitality is <em>our thing.</em></h2></div><p>Every good stay comes down to thoughtful people and the small details they take care of.</p></div>
+        <div class="people-intro"><div><span class="people-kicker">OUR TEAM</span><h3>Here to make you feel at home.</h3></div><p>Our hospitality team works across guest welcome, food and drinks, room care and rooftop events. We aim to make every visit feel friendly, comfortable and well looked after.</p></div>
+        <div class="roles-grid">
+          <article class="role-card"><span class="role-number">01</span><h3>Guest welcome</h3><p>Helping guests with enquiries, arrivals and the details of their stay.</p></article>
+          <article class="role-card"><span class="role-number">02</span><h3>Food & beverage</h3><p>Preparing Kenyan favourites and serving drinks with care.</p></article>
+          <article class="role-card"><span class="role-number">03</span><h3>Room care</h3><p>Keeping accommodation clean, comfortable and ready for guests.</p></article>
+          <article class="role-card"><span class="role-number">04</span><h3>Rooftop & events</h3><p>Helping conference and celebration organisers plan their visit.</p></article>
+        </div>
+        <div class="values-wrap"><div class="values-heading"><p class="eyebrow"><span></span> WHAT GUIDES US</p><h3>Our values.</h3></div><div class="values-grid"><article><span>01</span><h4>Warmth</h4><p>A genuine welcome for every guest.</p></article><article><span>02</span><h4>Care</h4><p>Thoughtful service in the moments that matter.</p></article><article><span>03</span><h4>Respect</h4><p>Making everyone feel comfortable and valued.</p></article><article><span>04</span><h4>Community</h4><p>Rooted in Embakasi and proud to serve our neighbourhood.</p></article></div></div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow"><span></span> GOOD THINGS, ALL IN ONE PLACE</p><h2>Stay, sip & <em>savour.</em></h2></div><p>Pull up a chair, find a favourite or settle in for a while. There’s a little something for every kind of visit.</p></div>
+        <div class="service-tabs" role="tablist" aria-label="Choose a service"><button class="service-tab is-active" type="button" role="tab" id="tab-drinks" aria-selected="true" aria-controls="panel-drinks" data-panel="drinks">01 <span>Drinks</span></button><button class="service-tab" type="button" role="tab" id="tab-food" aria-selected="false" aria-controls="panel-food" data-panel="food">02 <span>Kenyan food</span></button><button class="service-tab" type="button" role="tab" id="tab-stay" aria-selected="false" aria-controls="panel-stay" data-panel="stay">03 <span>Accommodation</span></button></div>
+        <div class="service-panel is-visible" id="panel-drinks" role="tabpanel" aria-labelledby="tab-drinks" tabindex="0"><div class="menu-intro"><div><p class="eyebrow">THE BAR MENU</p><h3>Something to sip.</h3></div><p>Enjoy a chilled favourite or a warm cup. Prices are indicative sample prices in Kenyan shillings; please confirm availability with us.</p></div><h4 class="menu-category">Soft drinks & hot drinks</h4><div class="menu-grid" id="drinks-list"></div><h4 class="menu-category">Alcoholic drinks</h4><div class="menu-grid" id="alcohol-list"></div></div>
+        <div class="service-panel" id="panel-food" role="tabpanel" aria-labelledby="tab-food" tabindex="0" hidden><div class="menu-intro"><div><p class="eyebrow">FROM OUR KITCHEN</p><h3>Kenyan comfort food.</h3></div><p>Familiar, satisfying dishes made for sharing or enjoying at your own pace. Sample prices in KSh; availability may vary.</p></div><div class="menu-grid" id="food-list"></div></div>
+        <div class="service-panel" id="panel-stay" role="tabpanel" aria-labelledby="tab-stay" tabindex="0" hidden><div class="stay-callout"><div><p class="eyebrow">A ROOM WHEN YOU NEED ONE</p><h3>Rest easy in Embakasi.</h3><p>We have 34 rooms with rates from KSh 1,000 per 12 hours. Browse the room list or send us an enquiry and we’ll confirm availability.</p></div><a class="button button-dark js-whatsapp" data-kind="room-general" href="#contact">Ask about rooms <span aria-hidden="true">↗</span></a></div><div class="stay-mini"><img src="assets/room-standard.jpg" alt="A neat, comfortable guest room" loading="lazy"><div><span class="mini-label">COMFORTABLE · CONVENIENT · WELCOMING</span><p>Rooms from <b>KSh 1,000 per 12 hours.</b></p><a class="button button-dark js-reveal-rooms" href="#rooms">Browse all rooms <span aria-hidden="true">→</span></a></div></div></div>
+      </div>
+    </section>
+
+    <section class="section rooms-section" id="rooms" hidden aria-hidden="true" tabindex="-1">
+      <div class="container">
+        <div class="section-heading rooms-heading"><div><p class="eyebrow eyebrow-light"><span></span> YOUR SPACE TO UNWIND</p><h2>Find your <em>room.</em></h2></div><p>Pick a room to start a booking enquiry. All rates shown are for a 12-hour stay; availability is confirmed by our team.</p></div>
+        <div class="room-toolbar"><p><span class="rate-dot rate-basic"></span> KSh 1,000 <span class="rate-dot rate-standard"></span> KSh 1,500 <small>per 12 hours</small></p><label class="room-search"><span class="sr-only">Search rooms</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg><input id="room-search" type="search" placeholder="Find a room…" autocomplete="off"></label></div>
+        <div class="rooms-grid" id="rooms-grid" aria-live="polite"></div><p class="room-note" id="room-count"></p>
+      </div>
+    </section>
+
+    <section class="visit-banner"><div class="container visit-inner"><div><p class="eyebrow eyebrow-light"><span></span> YOUR TABLE IS WAITING</p><h2>Good food. Good company.<br><em>Good to have you here.</em></h2></div><a class="button button-gold js-whatsapp" data-kind="food-general" href="#services">Order through WhatsApp <span aria-hidden="true">↗</span></a></div></section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy"><p class="eyebrow"><span></span> LET’S MAKE IT EASY</p><h2>We’d love to<br><em>hear from you.</em></h2><p>Ask us about a room, place a food order, plan a rooftop event or simply get in touch.</p><a class="button button-dark js-whatsapp" data-kind="general" href="#contact">Message us on WhatsApp <span aria-hidden="true">↗</span></a></div>
+        <div class="contact-card"><div class="contact-item"><span class="contact-icon" aria-hidden="true">⌖</span><div><small>VISIT US</small><p>Embakasi Pipeline<br>Nairobi, Kenya</p></div></div><div class="contact-item"><span class="contact-icon" aria-hidden="true">☎</span><div><small>CALL US</small><a href="tel:+254141415944">+254 141 415 944</a></div></div><div class="contact-item"><span class="contact-icon" aria-hidden="true">✉</span><div><small>EMAIL US</small><a href="mailto:namuliavictor577@gmail.com">namuliavictor577@gmail.com</a></div></div><div class="social-row"><span>FIND US ONLINE</span><a class="social-link" id="facebook-link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook (update with your business page link)">f</a><a class="social-link social-link-in" id="linkedin-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (update with your business page link)">in</a><a class="social-link social-link-wa js-whatsapp" data-kind="general" href="#contact" aria-label="WhatsApp Destination Lounge">◉</a></div></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">D<span>L</span></span><span class="brand-name">Destination <b>Lounge</b><small>EMBAKASI · NAIROBI</small></span></a><p>Stay a little. Feel at home.</p><small>© <span id="year"></span> Destination Lounge. All rights reserved.</small></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
